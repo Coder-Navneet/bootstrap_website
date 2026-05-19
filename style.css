@@ -2,6 +2,11 @@ body{
     background: linear-gradient(45deg ,#19254b , #000000);
     color: #ffffff;
     box-sizing: border-box;
+
+  font-family: "Poppins", sans-serif;
+  font-weight: 300;
+  font-style: normal;
+
 }
 .logo{
     font-size: 28px;
@@ -18,12 +23,27 @@ body{
     font-size: 60px;
     margin-bottom: 20px;
 }
-.button{
+.btn-primary:hover{
+    transform: translate(-3y);
+    box-shadow: 0 10px 25px rgba(99, 102, 241, 0.4);
+}
+.btn-primary{
     border: none;
     border-radius: 20px;
-    background: linear-gradient(45deg , #6366f1 , black);
+    background: linear-gradient(45deg ,#6366f1, #8b5cf6 );
     padding: 10px 20px;    
     font-size: 20px;
+}
+.btn-secondary{
+     border: 1px solid rgb(58, 54, 54);
+    border-radius: 20px;
+    background: transparent;
+    padding: 10px 20px;    
+    font-size: 20px;
+}
+.btn-secondary:hover{
+    background: #ffffff;
+    color: black;
 }
 .left-m{
     margin-right: 120px;
@@ -39,6 +59,7 @@ body{
     /* height: 100vh; */
     width: 85%;
     margin: 100px auto 180px;
+    
 }
 .card{
     background: #1e293b;
@@ -47,4 +68,12 @@ body{
 }
 .Features{
     list-style: none;
+}
+.number{
+    font-size: 50px;
+    color: #818cf8;
+}
+.footer , .footer-menu{
+    /* width: 100%; */
+    background: #020617;
 }
