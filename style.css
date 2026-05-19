@@ -1,0 +1,50 @@
+body{
+    background: linear-gradient(45deg ,#19254b , #000000);
+    color: #ffffff;
+    box-sizing: border-box;
+}
+.logo{
+    font-size: 28px;
+    margin-left: 120px;
+}
+.header{
+    background: #0f172a;
+    height: 93px;
+}
+.menu{
+    font-size: 20px;
+}
+.h1{
+    font-size: 60px;
+    margin-bottom: 20px;
+}
+.button{
+    border: none;
+    border-radius: 20px;
+    background: linear-gradient(45deg , #6366f1 , black);
+    padding: 10px 20px;    
+    font-size: 20px;
+}
+.left-m{
+    margin-right: 120px;
+}
+.button:hover{
+    
+}
+.menu{
+    color: #ffffff;
+    text-decoration: none;
+}
+.main-slide{
+    /* height: 100vh; */
+    width: 85%;
+    margin: 100px auto 180px;
+}
+.card{
+    background: #1e293b;
+    color: #ffffff;
+    border: none;
+}
+.Features{
+    list-style: none;
+}
