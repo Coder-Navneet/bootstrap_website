@@ -1,0 +1,11 @@
+*{
+      font-family: "Poppins", sans-serif;
+    
+}
+body{
+    background-color: #1b2245;
+    color: #ffffff;
+}
+.btn-primary{
+    background: #6e4dc8;
+}
